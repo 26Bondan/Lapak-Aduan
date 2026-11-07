@@ -11,12 +11,33 @@
         body {
             font-family: 'Roboto', sans-serif;
             background-color: #f0ebf8;
+            margin: 0;
         }
     </style>
 </head>
-<body class="py-8 px-4 flex justify-center">
+<body class="bg-[#f0ebf8] min-h-screen flex flex-col items-center">
 
-    <div class="w-full max-w-2xl">
+    <!-- HEADER / NAVBAR DENGAN LOGO & KEMBALI -->
+    <header class="w-full bg-[#0a192f] text-white py-4 px-6 md:px-12 flex justify-between items-center shadow-md mb-8">
+        <!-- Bagian Kiri: Logo & Judul Instansi -->
+        <div class="flex items-center space-x-3">
+            <img src="{{ asset('images/logo.png') }}" alt="Logo Dinas PU" class="h-10 w-auto object-contain">
+            <div>
+                <h2 class="text-base font-bold leading-tight">Portal Layanan Dinas PU</h2>
+                <p class="text-xs text-gray-300">Kabupaten Banyumas</p>
+            </div>
+        </div>
+
+        <!-- Bagian Kanan: Tombol Kembali -->
+        <div>
+            <a href="{{ route('home') }}" class="text-sm text-gray-300 hover:text-white transition-colors flex items-center space-x-1">
+                <span>&larr; Kembali</span>
+            </a>
+        </div>
+    </header>
+
+    <!-- KONTAINER UTAMA FORMULIR -->
+    <div class="w-full max-w-2xl px-4 pb-12">
         
         <!-- Pesan Sukses -->
         @if (session('success'))

@@ -15,11 +15,7 @@
             {{-- BRAND / LOGO DINAS PU --}}
             <div class="mb-6 text-center">
                 <a href="{{ route('home') }}" class="inline-flex flex-col items-center gap-3 group">
-                    <img
-                        src="{{ asset('images/logo.png') }}"
-                        alt="Logo Dinas PU Banyumas"
-                        class="h-16 w-auto object-contain"
-                        >
+                    <img src="{{ asset('images/logo.png') }}" alt="Logo Dinas PU Banyumas" class="h-16 w-auto object-contain">
                     <div>
                         <div class="text-xl font-extrabold text-white tracking-wide">
                             Portal Layanan Dinas PU

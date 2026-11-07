@@ -17,7 +17,7 @@
 
             <div class="flex items-center gap-3">
                 <img
-                    src="{{ asset('images/logo.jpg') }}"
+                    src="{{ asset('images/logo.png') }}"
                     alt="Logo"
                     class="h-12 w-12 rounded-lg object-contain"
                 >
