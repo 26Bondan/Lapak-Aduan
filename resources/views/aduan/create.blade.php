@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>Form Pengaduan - Portal Layanan Dinas PU</title>
+    <title>Form Pengaduan - Dinas Pekerjaan Umum Kabupaten Banyumas</title>
 
     @vite(['resources/css/app.css', 'resources/js/app.js'])
 </head>
@@ -24,7 +24,7 @@
 
                 <div>
                     <h1 class="font-bold">
-                        Portal Layanan Dinas PU
+                        DINAS PEKERJAAN UMUM
                     </h1>
 
                     <p class="text-sm text-blue-200">
@@ -37,7 +37,7 @@
                 href="{{ route('home') }}"
                 class="text-sm hover:text-yellow-300"
             >
-                ← Kembali
+                Kembali
             </a>
 
         </div>
@@ -199,25 +199,31 @@
                     </label>
 
                     <select
-                        id="kategori"
-                        name="kategori"
-                        class="w-full rounded-lg border border-slate-300 bg-white px-4 py-3 focus:border-blue-600 focus:ring-2 focus:ring-blue-200"
-                        required
-                    >
-                        <option value="">-- Pilih Kategori --</option>
-                        <option value="Bidang Sumber Daya Air, Air Limbah dan Air Minum" {{ old('kategori') == 'Bidang Sumber Daya Air, Air Limbah dan Air Minum' ? 'selected' : '' }}>
-                            Bidang Sumber Daya Air, Air Limbah dan Air Minum
-                        </option>
-                        <option value="Bidang Bangunan Gedung, Penataan Bangunan dan Lingkungannya, Permukiman dan Persampahan" {{ old('kategori') == 'Bidang Bangunan Gedung, Penataan Bangunan dan Lingkungannya, Permukiman dan Persampahan' ? 'selected' : '' }}>
-                            Bidang Bangunan Gedung, Penataan Bangunan dan Lingkungannya, Permukiman dan Persampahan
-                        </option>
-                        <option value="Bidang Jalan dan Drainase" {{ old('kategori') == 'Bidang Jalan dan Drainase' ? 'selected' : '' }}>
-                            Bidang Jalan dan Drainase
-                        </option>
-                        <option value="Bidang Penataan Ruang dan Jasa Konstruksi" {{ old('kategori') == 'Bidang Penataan Ruang dan Jasa Konstruksi' ? 'selected' : '' }}>
-                            Bidang Penataan Ruang dan Jasa Konstruksi
-                        </option>
-                    </select>
+    id="kategori"
+    name="kategori"
+    class="w-full rounded-lg border border-slate-300 bg-white px-4 py-3 focus:border-blue-600 focus:ring-2 focus:ring-blue-200"
+    required
+>
+    <option value="">Pilih Kategori</option>
+    <option value="Jalan dan Jembatan" {{ old('kategori') == 'Jalan dan Jembatan' ? 'selected' : '' }}>
+        Jalan dan Jembatan
+    </option>
+    <option value="Drainase dan Banjir" {{ old('kategori') == 'Drainase dan Banjir' ? 'selected' : '' }}>
+        Drainase dan Banjir
+    </option>
+    <option value="Irigasi, Sungai dan Air Bersih" {{ old('kategori') == 'Irigasi, Sungai dan Air Bersih' ? 'selected' : '' }}>
+        Irigasi, Sungai dan Air Bersih
+    </option>
+    <option value="Bangunan dan Lingkungan" {{ old('kategori') == 'Bangunan dan Lingkungan' ? 'selected' : '' }}>
+        Bangunan dan Lingkungan
+    </option>
+    <option value="Tata Ruang dan Perizinan" {{ old('kategori') == 'Tata Ruang dan Perizinan' ? 'selected' : '' }}>
+        Tata Ruang dan Perizinan
+    </option>
+    <option value="Lainnya" {{ old('kategori') == 'Lainnya' ? 'selected' : '' }}>
+        Lainnya
+    </option>
+</select>
                 </div>
 
                 {{-- SUB KATEGORI / LAYANAN --}}
@@ -232,7 +238,7 @@
                         class="w-full rounded-lg border border-slate-300 bg-white px-4 py-3 focus:border-blue-600 focus:ring-2 focus:ring-blue-200"
                         required
                     >
-                        <option value="">-- Pilih Sub Kategori --</option>
+                        <option value="">Pilih Sub Kategori</option>
                     </select>
                 </div>
             </div>
@@ -340,41 +346,49 @@
 
     </main>
 
-    {{-- JAVASCRIPT UNTUK SUB KATEGORI DINAMIS --}}
     <script>
         document.addEventListener('DOMContentLoaded', function () {
             const kategoriSelect = document.getElementById('kategori');
             const subKategoriSelect = document.getElementById('sub_kategori');
 
-            // Data sub-kategori disesuaikan dengan 4 bidang utama
+            // UBAH TEKS DI SINI SESUAI KEBUTUHAN ANDA
             const subKategoriData = {
-                "Bidang Sumber Daya Air, Air Limbah dan Air Minum": [
-                    "Pengelolaan & Reboisasi Sumber Daya Air (SDA)",
-                    "Sistem Pengelolaan Air Limbah Domestik & Industri",
-                    "Penyediaan & Jaringan Air Minum"
+                "Jalan dan Jembatan": [
+                    "Jalan Rusak",
+                    "Jembatan Rusak",
+                    "Trotoar Rusak",
+                    "Tebing Jalan Longsor"
                 ],
-                "Bidang Bangunan Gedung, Penataan Bangunan dan Lingkungannya, Permukiman dan Persampahan": [
-                    "Persetujuan & Penataan Bangunan Gedung (PBG / SLF)",
+                "Drainase dan Banjir": [
+                    "Got Tersumbat",
+                    "Drainase Rusak",
+                    "Banjir di Jalan"
+                ],
+                "Irigasi, Sungai dan Air Bersih": [
+                    "Saluran Irigasi Sawah Rusak",
+                    "Tanggul Sungai Jebol",
+                    "Pipa Air Bersihr"
+                ],
+                "Bangunan dan Lingkungan": [
+                    "Kerusakan Gedung Fasilitas Umum",
                     "Penataan Kawasan Permukiman",
-                    "Pengelolaan & Pengangkutan Persampahan"
+                    "Masalah Persampahan"
                 ],
-                "Bidang Jalan dan Drainase": [
-                    "Pembangunan & Perbaikan Jalan",
-                    "Sistem Drainase & Pengendalian Banjir"
+                "Tata Ruang dan Perizinan": [
+                    "Pelanggaran Tata Ruang",
+                    "Informasi Perizinan"
                 ],
-                "Bidang Penataan Ruang dan Jasa Konstruksi": [
-                    "Penataan Ruang & Kesesuaian Pemanfaatan Ruang",
-                    "Pembinaan, Pengujian & Pengawasan Jasa Konstruksi"
+                "Lainnya": [
+                    "Usulan Pembangunan Baru",
+                    "Konsultasi Umum"
                 ]
             };
 
-            // Menyimpan nilai lama dari Laravel jika form di-reload
             const oldSubKategori = "{{ old('sub_kategori') }}";
 
             function updateSubKategori() {
                 const selectedKategori = kategoriSelect.value;
 
-                // Reset opsi sub-kategori
                 subKategoriSelect.innerHTML = '<option value="">-- Pilih Sub Kategori --</option>';
 
                 if (selectedKategori && subKategoriData[selectedKategori]) {
@@ -392,15 +406,12 @@
                 }
             }
 
-            // Jalankan event listener saat opsi dipilih
             kategoriSelect.addEventListener('change', updateSubKategori);
 
-            // Jalankan saat pertama kali halaman di-load jika sudah ada nilai sebelumnya (old value)
             if (kategoriSelect.value) {
                 updateSubKategori();
             }
         });
     </script>
-
 </body>
 </html>

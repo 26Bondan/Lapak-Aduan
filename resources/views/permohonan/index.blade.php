@@ -16,13 +16,13 @@
     <header class="bg-[#0b1e47] text-white shadow">
         <div class="mx-auto flex max-w-7xl items-center justify-between px-6 py-4">
             <div class="flex items-center gap-3">
-                <img src="{{ asset('images/logo.jpg') }}" alt="Logo" class="h-10 w-10 rounded-lg object-contain">
+                <img src="{{ asset('images/logo.png') }}" alt="Logo" class="h-10 w-10 rounded-lg object-contain">
                 <div>
-                    <h1 class="font-bold text-base">Portal Layanan Dinas PU</h1>
+                    <h1 class="font-bold text-base">DINAS PEKERJAAN UMUM</h1>
                     <p class="text-xs text-blue-200">Kabupaten Banyumas</p>
                 </div>
             </div>
-            <a href="{{ route('home') }}" class="text-sm hover:text-yellow-300">← Kembali</a>
+            <a href="{{ route('home') }}" class="text-sm hover:text-yellow-300">Beranda</a>
         </div>
     </header>
 

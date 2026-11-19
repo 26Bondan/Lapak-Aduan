@@ -16,7 +16,7 @@
             <div class="flex items-center justify-between h-16">
                 <div class="flex items-center gap-3">
                     <a href="{{ route('home') }}" class="text-xl font-bold text-white hover:text-blue-200">
-                        Portal Layanan Dinas PU
+                        DINAS PEKERJAAN UMUM
                     </a>
                 </div>
 
@@ -39,7 +39,7 @@
                 Daftar Aduan
             </h1>
             <p class="mt-2 text-slate-600">
-                Daftar aduan yang telah disampaikan melalui Lapak Aduan Banyumas.
+                Daftar aduan yang telah disampaikan melalui Lapak Aduan.
             </p>
         </div>
 

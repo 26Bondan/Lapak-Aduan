@@ -26,6 +26,47 @@ Route::middleware('auth')->group(function () {
     Route::put('/profil/password', [ProfileController::class, 'updatePassword'])->name('profile.password.update');
 });
 
+Route::get('/layanan/penyedotan-limbah-domestik', function () {
+    return view('layanan.limbah-domestik');
+})->name('layanan.limbah');
+
+Route::get('/layanan/rumija', function () {
+    return view('layanan.rumija');
+})->name('layanan.rumija');
+
+Route::get('/layanan/pkkpr', function () {
+    return view('layanan.pkkpr');
+})->name('layanan.pkkpr');
+
+Route::get('/layanan/penyewaan-mobil-toilet', function () {
+    return view('layanan.mobil-toilet');
+})->name('layanan.toilet');
+
+Route::get('/layanan/laporan-informasi-publik', function () {
+    return view('layanan.laporan-informasi');
+})->name('layanan.laporan');
+
+Route::get('/layanan/maklumat', function () {
+    return view('layanan.maklumat');
+})->name('layanan.maklumat');
+
+Route::get('/layanan/sippn', function () {
+    return view('layanan.sippn');
+})->name('layanan.sippn');
+
+Route::get('/layanan/rekomtek', function () {
+    return view('layanan.rekomtek');
+})->name('layanan.rekomtek');
+
+Route::get('/layanan/aset', function () {
+    return view('layanan.aset');
+})->name('layanan.aset');
+
+//FAQ
+Route::get('/faq', function () {
+    return view('faq');
+})->name('faq');
+
 // Aduan Publik
 Route::get('/daftar-aduan', [LaporanController::class, 'index'])->name('aduan.index');
 Route::get('/aduan', [LaporanController::class, 'create'])->middleware('auth')->name('aduan.create');

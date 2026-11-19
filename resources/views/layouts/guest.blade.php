@@ -18,7 +18,7 @@
                     <img src="{{ asset('images/logo.png') }}" alt="Logo Dinas PU Banyumas" class="h-16 w-auto object-contain">
                     <div>
                         <div class="text-xl font-extrabold text-white tracking-wide">
-                            Portal Layanan Dinas PU
+                            DINAS PEKERJAAN UMUM
                         </div>
                         <div class="text-xs font-semibold text-yellow-300">
                             Kabupaten Banyumas

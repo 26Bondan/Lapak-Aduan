@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Permohonan Informasi - Portal Layanan Dinas PU</title>
+    <title>Permohonan Informasi - DINAS PEKERJAAN UMUM</title>
     @vite(['resources/css/app.css', 'resources/js/app.js'])
 </head>
 <body class="min-h-screen bg-[#f8fafc] text-slate-700 font-sans pb-12">
@@ -14,11 +14,11 @@
             <div class="flex items-center gap-3">
                 <img src="{{ asset('images/logo.png') }}" alt="Logo" class="h-10 w-10 rounded-lg object-contain">
                 <div>
-                    <h1 class="font-bold text-base">Portal Layanan Dinas PU</h1>
+                    <h1 class="font-bold text-base">DINAS PEKERJAAN UMUM</h1>
                     <p class="text-xs text-blue-200">Kabupaten Banyumas</p>
                 </div>
             </div>
-            <a href="{{ route('home') }}" class="text-sm hover:text-yellow-300">← Kembali</a>
+            <a href="{{ route('home') }}" class="text-sm hover:text-yellow-300">Beranda</a>
         </div>
     </header>
 
@@ -128,6 +128,16 @@
                         <option value="Kepentingan Hukum" {{ old('tujuan_penggunaan') == 'Kepentingan Hukum' ? 'selected' : '' }}>Kepentingan Hukum</option>
                         <option value="Informasi Magang" {{ old('tujuan_penggunaan') == 'Informasi Magang' ? 'selected' : '' }}>Informasi Magang</option>
                         <option value="Lainnya" {{ old('tujuan_penggunaan') == 'Lainnya' ? 'selected' : '' }}>Lainnya</option>
+                    </select>
+                </div>
+
+                {{-- Format Informasi (BARU DITAMBAHKAN) --}}
+                <div>
+                    <label class="block text-sm font-semibold text-slate-800 mb-2">Format Informasi yang Diminta <span class="text-red-500">*</span></label>
+                    <select name="format_informasi" class="w-full px-4 py-2.5 rounded-lg border border-slate-300 bg-white text-slate-700 focus:outline-none focus:ring-2 focus:ring-blue-500 text-sm" required>
+                        <option value="" disabled selected>Pilih format informasi</option>
+                        <option value="Softcopy (PDF/Digital)" {{ old('format_informasi') == 'Softcopy (PDF/Digital)' ? 'selected' : '' }}>Softcopy (PDF/Digital)</option>
+                        <option value="Hardcopy (Cetak)" {{ old('format_informasi') == 'Hardcopy (Cetak)' ? 'selected' : '' }}>Hardcopy (Cetak)</option>
                     </select>
                 </div>
 
