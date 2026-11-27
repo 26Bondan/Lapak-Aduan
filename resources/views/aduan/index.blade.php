@@ -171,31 +171,37 @@
                             </select>
                         </div>
 
-                        <!-- 3. Select Kategori -->
-                        <div class="md:col-span-2">
-                            <label for="filter_kategori" class="block text-xs font-bold uppercase text-slate-600 mb-1">
-                                Kategori
-                            </label>
-                            <select 
-                                name="kategori" 
-                                id="filter_kategori" 
-                                class="w-full rounded-lg border-slate-300 px-4 py-2.5 text-sm cursor-pointer focus:border-blue-600 focus:ring-2 focus:ring-blue-200"
-                            >
-                                <option value="">-- Pilih Kategori --</option>
-                                <option value="Bidang Sumber Daya Air, Air Limbah dan Air Minum" {{ request('kategori') == 'Bidang Sumber Daya Air, Air Limbah dan Air Minum' ? 'selected' : '' }}>
-                                    Bidang Sumber Daya Air, Air Limbah dan Air Minum
-                                </option>
-                                <option value="Bidang Bangunan Gedung, Penataan Bangunan dan Lingkungannya, Permukiman dan Persampahan" {{ request('kategori') == 'Bidang Bangunan Gedung, Penataan Bangunan dan Lingkungannya, Permukiman dan Persampahan' ? 'selected' : '' }}>
-                                    Bidang Bangunan Gedung, Penataan Bangunan dan Lingkungannya, Permukiman dan Persampahan
-                                </option>
-                                <option value="Bidang Jalan dan Drainase" {{ request('kategori') == 'Bidang Jalan dan Drainase' ? 'selected' : '' }}>
-                                    Bidang Jalan dan Drainase
-                                </option>
-                                <option value="Bidang Penataan Ruang dan Jasa Konstruksi" {{ request('kategori') == 'Bidang Penataan Ruang dan Jasa Konstruksi' ? 'selected' : '' }}>
-                                    Bidang Penataan Ruang dan Jasa Konstruksi
-                                </option>
-                            </select>
-                        </div>
+                        <!-- 3. Select Kategori (Ganti dengan kode ini) -->
+<div class="md:col-span-2">
+    <label for="filter_kategori" class="block text-xs font-bold uppercase text-slate-600 mb-1">
+        Kategori
+    </label>
+    <select 
+        name="kategori" 
+        id="filter_kategori" 
+        class="w-full rounded-lg border-slate-300 px-4 py-2.5 text-sm cursor-pointer focus:border-blue-600 focus:ring-2 focus:ring-blue-200"
+    >
+        <option value="">-- Semua Kategori --</option>
+        <option value="Jalan dan Jembatan" {{ request('kategori') == 'Jalan dan Jembatan' ? 'selected' : '' }}>
+            Jalan dan Jembatan
+        </option>
+        <option value="Drainase dan Banjir" {{ request('kategori') == 'Drainase dan Banjir' ? 'selected' : '' }}>
+            Drainase dan Banjir
+        </option>
+        <option value="Irigasi, Sungai dan Air Bersih" {{ request('kategori') == 'Irigasi, Sungai dan Air Bersih' ? 'selected' : '' }}>
+            Irigasi, Sungai dan Air Bersih
+        </option>
+        <option value="Bangunan dan Lingkungan" {{ request('kategori') == 'Bangunan dan Lingkungan' ? 'selected' : '' }}>
+            Bangunan dan Lingkungan
+        </option>
+        <option value="Tata Ruang dan Perizinan" {{ request('kategori') == 'Tata Ruang dan Perizinan' ? 'selected' : '' }}>
+            Tata Ruang dan Perizinan
+        </option>
+        <option value="Lainnya" {{ request('kategori') == 'Lainnya' ? 'selected' : '' }}>
+            Lainnya
+        </option>
+    </select>
+</div>
 
                         <!-- Tombol Submit & Reset Admin -->
                         <div class="md:col-span-4 flex items-center justify-end gap-3 pt-2">

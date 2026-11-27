@@ -346,7 +346,7 @@
                 "Irigasi, Sungai dan Air Bersih": [
                     "Saluran Irigasi Sawah Rusak",
                     "Tanggul Sungai Jebol",
-                    "Pipa Air Bersihr"
+                    "Pipa Air Bersih"
                 ],
                 "Bangunan dan Lingkungan": [
                     "Kerusakan Gedung Fasilitas Umum",
