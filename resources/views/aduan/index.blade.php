@@ -10,22 +10,22 @@
 
 <body class="bg-slate-100 text-slate-800 min-h-screen">
 
-    <!-- Header -->
-    <header class="bg-blue-950 text-white shadow">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="flex items-center justify-between h-16">
-                <div class="flex items-center gap-3">
-                    <a href="{{ route('home') }}" class="text-xl font-bold text-white hover:text-blue-200">
+     {{-- HEADER SEDERHANA --}}
+    <header class="sticky top-0 z-50 bg-white text-slate-800 shadow-md">
+        <div class="mx-auto flex max-w-7xl items-center justify-between px-6 py-4 sm:px-10">
+            <a href="{{ route('home') }}" class="flex items-center gap-3">
+                <img src="{{ asset('images/logo.png') }}" alt="Logo Dinas PU Banyumas" class="h-12 w-12 object-contain">
+                <div>
+                    <div class="text-sm font-extrabold leading-tight text-slate-900 sm:text-base">
                         DINAS PEKERJAAN UMUM
-                    </a>
+                    </div>
+                    <p class="text-xs font-medium text-slate-500">Kabupaten Banyumas</p>
                 </div>
+            </a>
 
-                <div class="flex items-center gap-4">
-                    <a href="{{ route('home') }}" class="text-sm hover:text-yellow-300">
-                        Beranda
-                    </a>
-                </div>
-            </div>
+            <a href="{{ route('home') }}" class="rounded-xl bg-blue-900 px-4 py-2 text-sm font-bold text-white transition hover:bg-blue-800">
+                Beranda
+            </a>
         </div>
     </header>
 

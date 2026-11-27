@@ -11,35 +11,22 @@
 
 <body class="min-h-screen bg-slate-100">
 
-    {{-- HEADER --}}
-    <header class="bg-blue-950 text-white shadow">
-        <div class="mx-auto flex max-w-7xl items-center justify-between px-6 py-4">
-
-            <div class="flex items-center gap-3">
-                <img
-                    src="{{ asset('images/logo.png') }}"
-                    alt="Logo"
-                    class="h-12 w-12 rounded-lg object-contain"
-                >
-
+     {{-- HEADER SEDERHANA --}}
+    <header class="sticky top-0 z-50 bg-white text-slate-800 shadow-md">
+        <div class="mx-auto flex max-w-7xl items-center justify-between px-6 py-4 sm:px-10">
+            <a href="{{ route('home') }}" class="flex items-center gap-3">
+                <img src="{{ asset('images/logo.png') }}" alt="Logo Dinas PU Banyumas" class="h-12 w-12 object-contain">
                 <div>
-                    <h1 class="font-bold">
+                    <div class="text-sm font-extrabold leading-tight text-slate-900 sm:text-base">
                         DINAS PEKERJAAN UMUM
-                    </h1>
-
-                    <p class="text-sm text-blue-200">
-                        Kabupaten Banyumas
-                    </p>
+                    </div>
+                    <p class="text-xs font-medium text-slate-500">Kabupaten Banyumas</p>
                 </div>
-            </div>
-
-            <a
-                href="{{ route('home') }}"
-                class="text-sm hover:text-yellow-300"
-            >
-                Kembali
             </a>
 
+            <a href="{{ route('home') }}" class="rounded-xl bg-blue-900 px-4 py-2 text-sm font-bold text-white transition hover:bg-blue-800">
+                Beranda
+            </a>
         </div>
     </header>
 
@@ -285,21 +272,16 @@
 
             {{-- FILE DOKUMEN / FOTO PENDUKUNG --}}
             <div class="mb-6">
-
                 <label class="mb-2 block font-semibold text-slate-700">
                     Upload Foto Lampiran <span class="font-normal text-slate-500">(Opsional)</span>
                 </label>
-
                 <input
                     type="file"
                     name="foto_lampiran"
                     accept=".jpg,.jpeg,.png"
                     class="w-full rounded-lg border border-slate-300 bg-white px-4 py-3"
-                >
-
-                <p class="mt-2 text-xs text-slate-500">
+                >   <p class="mt-2 text-xs text-slate-500">
                     Format file: JPG, PNG (Maksimal 5 MB).
-                </p>
 
             </div>
 
@@ -339,11 +321,8 @@
                 >
                     Kirim Aduan
                 </button>
-
             </div>
-
         </form>
-
     </main>
 
     <script>

@@ -8,17 +8,22 @@
 </head>
 <body class="min-h-screen bg-[#f8fafc] text-slate-700 font-sans pb-12">
 
-    {{-- HEADER --}}
-    <header class="bg-[#0b1e47] text-white shadow">
-        <div class="mx-auto flex max-w-7xl items-center justify-between px-6 py-4">
-            <div class="flex items-center gap-3">
-                <img src="{{ asset('images/logo.png') }}" alt="Logo" class="h-10 w-10 rounded-lg object-contain">
+     {{-- HEADER SEDERHANA --}}
+    <header class="sticky top-0 z-50 bg-white text-slate-800 shadow-md">
+        <div class="mx-auto flex max-w-7xl items-center justify-between px-6 py-4 sm:px-10">
+            <a href="{{ route('home') }}" class="flex items-center gap-3">
+                <img src="{{ asset('images/logo.png') }}" alt="Logo Dinas PU Banyumas" class="h-12 w-12 object-contain">
                 <div>
-                    <h1 class="font-bold text-base">DINAS PEKERJAAN UMUM</h1>
-                    <p class="text-xs text-blue-200">Kabupaten Banyumas</p>
+                    <div class="text-sm font-extrabold leading-tight text-slate-900 sm:text-base">
+                        DINAS PEKERJAAN UMUM
+                    </div>
+                    <p class="text-xs font-medium text-slate-500">Kabupaten Banyumas</p>
                 </div>
-            </div>
-            <a href="{{ route('home') }}" class="text-sm hover:text-yellow-300">Beranda</a>
+            </a>
+
+            <a href="{{ route('home') }}" class="rounded-xl bg-blue-900 px-4 py-2 text-sm font-bold text-white transition hover:bg-blue-800">
+                Beranda
+            </a>
         </div>
     </header>
 
