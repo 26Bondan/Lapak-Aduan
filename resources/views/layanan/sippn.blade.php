@@ -135,10 +135,16 @@
         <span>SIPPN</span>
     </a>
 
-    <a href="{{ route('aduan.create') }}" 
-       class="flex items-start gap-2 py-3 transition {{ request()->routeIs('aduan.create') ? 'text-blue-700 font-bold' : 'hover:text-blue-700' }}">
+    <a href="{{ route('layanan.rekomtek') }}" 
+       class="flex items-start gap-2 py-3 transition {{ request()->routeIs('layanan.rekomtek') ? 'text-blue-700 font-bold' : 'hover:text-blue-700' }}">
         <span>•</span>
-        <span>Layanan Pengaduan Masyarakat</span>
+        <span>Layanan Rekomtek Peil Banjir</span>
+    </a>
+
+    <a href="{{ route('layanan.aset') }}" 
+       class="flex items-start gap-2 py-3 transition {{ request()->routeIs('layanan.aset') ? 'text-blue-700 font-bold' : 'hover:text-blue-700' }}">
+        <span>•</span>
+        <span>Layanan Pemakaian Aset</span>
     </a>
 </div>
                 </div>
